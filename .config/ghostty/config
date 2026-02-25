@@ -25,7 +25,7 @@ window-save-state = always
 # Background image settings
 background-image = /Users/resen/Pictures/WallpapersNS/frieren_terminal_background_focus_blurred.png
 background-image-fit = cover
-background-image-opacity = 0.25
+background-image-opacity = 0.15
 
 # Key bindings
 
