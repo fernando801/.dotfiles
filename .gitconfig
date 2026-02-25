@@ -1,15 +1,15 @@
 [user]
-	name = Fernando Resendiz
-	email = 38899746+fernando801@users.noreply.github.com
+    name = Fernando Resendiz
+    email = 38899746+fernando801@users.noreply.github.com
 
 [includeIf "gitdir:~/Projects/Oracle/"]
     path = .gitconfig-work
 
 [init]
-	defaultBranch = main
+    defaultBranch = main
 
 [core]
-	editor = nvim
+    editor = nvim
     pager = delta
 
 [interactive]
@@ -23,18 +23,24 @@
     # dark = true
     # light = true
 
+[pull]
+    ff = true
+
 [merge]
     conflictstyle = diff3
 
 [diff]
     colorMoved = default
+
 [filter "lfs"]
-	clean = git-lfs clean -- %f
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
-	required = true
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    process = git-lfs filter-process
+    required = true
+
 [rerere]
-	enabled = true
+    enabled = true
+
 [http]
-	postBuffer = 524288000
-	maxRequestBuffer = 1048576000
+    postBuffer = 524288000
+    maxRequestBuffer = 1048576000
