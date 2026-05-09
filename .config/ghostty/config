@@ -11,7 +11,7 @@ font-thicken = true
 
 # Cursor settings
 cursor-style = block
-shell-integration-features = no-cursor
+shell-integration-features = no-cursor,ssh-terminfo
 
 # Window settings
 fullscreen = true
