@@ -5,6 +5,9 @@
 [includeIf "gitdir:~/Projects/Oracle/"]
     path = .gitconfig-work
 
+[includeIf "gitdir:~/development/orahub/"]
+    path = .gitconfig-work
+
 [init]
     defaultBranch = main
 
