@@ -128,7 +128,7 @@ export NVM_DIR="$HOME/.nvm"
 if [[ ":$FPATH:" != *":$HOME/.zsh/completions:"* ]]; then export FPATH="$HOME/.zsh/completions:$FPATH"; fi
 
 # Deno
-. "$HOME/.deno/env"
+[ -f "$HOME/.deno/env" ] && . "$HOME/.deno/env"
 
 #bat
 export BAT_THEME="Catppuccin Mocha"
