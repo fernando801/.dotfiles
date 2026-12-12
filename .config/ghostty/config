@@ -27,8 +27,6 @@ background-image = /Users/resen/Pictures/WallpapersNS/frieren_terminal_backgroun
 background-image-fit = cover
 background-image-opacity = 0.15
 
-# Key bindings
-
 # Uncomment once you figure out how to get sessions without tmux
 # # # Tabs
 # keybind = ctrl+a>c=new_tab
