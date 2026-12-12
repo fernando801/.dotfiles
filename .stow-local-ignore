@@ -1,0 +1,6 @@
+# This file replaces stow's default ignore list
+\.git
+\.gitignore
+\.DS_Store
+^/README.*
+^/install\.sh

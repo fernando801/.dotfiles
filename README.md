@@ -6,22 +6,26 @@ This repository mirrors paths relative to `$HOME`. Running `stow` from this dire
 
 ## Setup
 
-Install GNU Stow if it is not already available:
+Install [Homebrew](https://brew.sh), then clone the repository into your home folder and run the install script:
 
 ```sh
-brew install stow
+git clone https://github.com/fernando801/.dotfiles.git ~/.dotfiles
+~/.dotfiles/install.sh
 ```
 
-Clone the repository into your home folder:
+The script is safe to re-run. It skips anything already installed and takes care of:
+
+- Command line tools: stow, fzf, fd, bat, eza, starship, tmux, neovim, git-delta, git-lfs
+- [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) with the autosuggestions and syntax highlighting plugins
+- [fzf-git.sh](https://github.com/junegunn/fzf-git.sh), the `ctrl-g` keybindings to explore git objects
+- [tpm](https://github.com/tmux-plugins/tpm), the tmux plugin manager (press `ctrl-a` `I` inside tmux to install the plugins)
+- [nvm](https://github.com/nvm-sh/nvm)
+- Symlinking the dotfiles with `stow`
+
+To only apply the dotfiles:
 
 ```sh
-git clone git@github.com:fernando801/.dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
-```
-
-Apply the dotfiles:
-
-```sh
 stow --target="$HOME" .
 ```
 
