@@ -189,3 +189,11 @@ fi
 export CLAUDE_DESKTOP_CONFIG=$HOME/Library/Application\ Support/Claude/claude_desktop_config.json
 
 eval "$(starship init zsh)"
+
+# pnpm
+export PNPM_HOME="/Users/resen/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
