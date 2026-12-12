@@ -107,6 +107,9 @@ alias ls="eza --icons=always"
 alias l="eza --icons=always -lh"
 alias la="eza --icons=always -lha"
 
+# clipboard alias
+alias clipboard="tr -d '\n' | pbcopy"
+
 # git alias
 alias gs="git status"
 
