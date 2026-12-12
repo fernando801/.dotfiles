@@ -2,11 +2,9 @@
     name = Fernando Resendiz
     email = 38899746+fernando801@users.noreply.github.com
 
-[includeIf "gitdir:~/Projects/Oracle/"]
-    path = .gitconfig-work
-
-[includeIf "gitdir:~/development/orahub/"]
-    path = .gitconfig-work
+# Machine-specific settings, not tracked in this repo (ignored if missing)
+[include]
+    path = .gitconfig-local
 
 [init]
     defaultBranch = main
